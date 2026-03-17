@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeShop — Premium Fashion & Lifestyle Store</title>
+  <meta name="description" content="Discover curated fashion, accessories, and lifestyle products at LuxeShop. Premium quality, unbeatable prices." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="topbar" id="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <i class="fas fa-shipping-fast"></i>
+        <span>Free shipping on orders over <strong>$75</strong></span>
+      </div>
+      <div class="topbar-center">
+        <span class="topbar-marquee">🔥 Summer Sale — Up to 60% Off · New Arrivals Every Week · Exclusive Members Deals</span>
+      </div>
+      <div class="topbar-right">
+        <a href="#"><i class="fas fa-phone-alt"></i> +1 800 555 0199</a>
+        <a href="#">Track Order</a>
+        <a href="#">Help</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#" class="logo" data-page="home">
+          <span class="logo-icon"><i class="fas fa-gem"></i></span>
+          <span class="logo-text">Luxe<span>Shop</span></span>
+        </a>
+        <nav class="nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a class="nav-link active" data-page="home">Home</a></li>
+            <li><a class="nav-link" data-page="shop">Shop</a></li>
+            <li><a class="nav-link" data-page="women">Women</a></li>
+            <li><a class="nav-link" data-page="men">Men</a></li>
+            <li><a class="nav-link" data-page="categories">Categories</a></li>
+            <li><a class="nav-link" data-page="contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn search-toggle" id="search-toggle" aria-label="Search"><i class="fas fa-search"></i></button>
+          <button class="icon-btn" id="wishlist-btn" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="badge" id="wishlist-count">0</span></button>
+          <button class="icon-btn cart-btn" id="cart-btn" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span class="badge" id="cart-count">0</span></button>
+          <button class="icon-btn" aria-label="Account"><i class="fas fa-user"></i></button>
+          <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </div>
+    <div class="search-bar" id="search-bar">
+      <div class="container">
+        <div class="search-inner">
+          <input type="text" id="search-input" placeholder="Search for products, brands, categories…" />
+          <button id="search-btn"><i class="fas fa-search"></i> Search</button>
+          <button class="search-close" id="search-close"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <aside class="mobile-nav" id="mobile-nav">
+    <div class="mobile-nav-header">
+      <span class="logo-text">Luxe<span>Shop</span></span>
+      <button id="mobile-close"><i class="fas fa-times"></i></button>
+    </div>
+    <nav>
+      <ul class="mobile-nav-list">
+        <li><a data-page="home"><i class="fas fa-home"></i> Home</a></li>
+        <li><a data-page="shop"><i class="fas fa-store"></i> Shop</a></li>
+        <li><a data-page="women"><i class="fas fa-female"></i> Women</a></li>
+        <li><a data-page="men"><i class="fas fa-male"></i> Men</a></li>
+        <li><a data-page="categories"><i class="fas fa-th-large"></i> Categories</a></li>
+        <li><a data-page="contact"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-nav-footer">
+      <div class="mobile-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== PAGE TRANSITION OVERLAY ===== -->
+  <div class="page-transition" id="page-transition"></div>
+
+  <!-- ===== MAIN CONTENT WRAPPER ===== -->
+  <main id="main-content">
+
+    <!-- ========================================
+         PAGE: HOME
+    ======================================== -->
+    <div class="page active" id="page-home">
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-bg-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+          <div class="hero-content" data-animate="fade-up">
+            <span class="hero-badge"><i class="fas fa-fire"></i> Summer Collection 2025</span>
+            <h1 class="hero-title">Elevate Your <br /><em>Style Game</em><br /> This Season</h1>
+            <p class="hero-subtitle">Discover handpicked premium fashion and lifestyle pieces curated for the modern trendsetter. Exclusive designs, luxurious quality.</p>
+            <div class="hero-cta">
+              <button class="btn btn-primary" data-page="shop">Shop Now <i class="fas fa-arrow-right"></i></button>
+              <button class="btn btn-outline" data-page="categories">Browse Collections</button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat"><span class="stat-num" data-count="12000">0</span><span>+</span><span class="stat-label">Products</span></div>
+              <div class="stat-divider"></div>
+              <div class="stat"><span class="stat-num" data-count="95000">0</span><span>+</span><span class="stat-label">Happy Clients</span></div>
+              <div class="stat-divider"></div>
+              <div class="stat"><span class="stat-num" data-count="150">0</span><span>+</span><span class="stat-label">Top Brands</span></div>
+            </div>
+          </div>
+          <div class="hero-image" data-animate="fade-left">
+            <div class="hero-img-wrapper">
+              <img src="images/hero_banner.png" alt="Premium Fashion Collection" />
+              <div class="hero-img-badge badge-top"><i class="fas fa-crown"></i> Premium Quality</div>
+              <div class="hero-img-badge badge-bottom"><i class="fas fa-percentage"></i> Up to 60% Off</div>
+            </div>
+          </div>
+        </div>
+        <button class="scroll-indicator" data-page="shop"><span>Explore</span><i class="fas fa-chevron-down"></i></button>
+      </section>
+
+      <!-- TRUST STRIP -->
+      <section class="trust-strip">
+        <div class="container">
+          <div class="trust-grid">
+            <div class="trust-item"><i class="fas fa-shipping-fast"></i><div><strong>Free Shipping</strong><span>On orders over $75</span></div></div>
+            <div class="trust-item"><i class="fas fa-undo-alt"></i><div><strong>Easy Returns</strong><span>30-day return policy</span></div></div>
+            <div class="trust-item"><i class="fas fa-shield-alt"></i><div><strong>Secure Payment</strong><span>100% protected checkout</span></div></div>
+            <div class="trust-item"><i class="fas fa-headset"></i><div><strong>24/7 Support</strong><span>Always here to help</span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORY HIGHLIGHTS (Home) -->
+      <section class="section categories" id="home-categories">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Collections</span>
+            <h2 class="section-title">Shop by Category</h2>
+            <p>Explore our carefully curated collections for every style and occasion.</p>
+          </div>
+          <div class="categories-grid" data-animate="fade-up">
+            <div class="category-card" data-page="women">
+              <div class="cat-img cat-img-photo">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80" alt="Women's Fashion" loading="lazy"/>
+                <div class="cat-img-overlay"></div>
+              </div>
+              <div class="cat-info"><h3>Women's Fashion</h3><span>284 Products</span></div>
+              <div class="cat-hover-btn">Shop Now <i class="fas fa-arrow-right"></i></div>
+            </div>
+            <div class="category-card" data-page="men">
+              <div class="cat-img cat-img-photo">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Men's Fashion" loading="lazy"/>
+                <div class="cat-img-overlay"></div>
+              </div>
+              <div class="cat-info"><h3>Men's Fashion</h3><span>196 Products</span></div>
+              <div class="cat-hover-btn">Shop Now <i class="fas fa-arrow-right"></i></div>
+            </div>
+            <div class="category-card" data-page="categories">
+              <div class="cat-img cat-img-photo">
+                <img src="https://images.unsplash.com/photo-1573408301185-9519f94a3e5a?w=600&q=80" alt="Accessories" loading="lazy"/>
+                <div class="cat-img-overlay"></div>
+              </div>
+              <div class="cat-info"><h3>Accessories</h3><span>312 Products</span></div>
+              <div class="cat-hover-btn">Shop Now <i class="fas fa-arrow-right"></i></div>
+            </div>
+            <div class="category-card" data-page="shop">
+              <div class="cat-img cat-img-photo">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Footwear" loading="lazy"/>
+                <div class="cat-img-overlay"></div>
+              </div>
+              <div class="cat-info"><h3>Footwear</h3><span>158 Products</span></div>
+              <div class="cat-hover-btn">Shop Now <i class="fas fa-arrow-right"></i></div>
+            </div>
+            <div class="category-card" data-page="shop">
+              <div class="cat-img cat-img-photo">
+                <img src="images/product_watch.png" alt="Watches" loading="lazy"/>
+                <div class="cat-img-overlay"></div>
+              </div>
+              <div class="cat-info"><h3>Watches</h3><span>92 Products</span></div>
+              <div class="cat-hover-btn">Shop Now <i class="fas fa-arrow-right"></i></div>
+            </div>
+            <div class="category-card" data-page="shop">
+              <div class="cat-img cat-img-photo">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Bags & Purses" loading="lazy"/>
+                <div class="cat-img-overlay"></div>
+              </div>
+              <div class="cat-info"><h3>Bags &amp; Purses</h3><span>124 Products</span></div>
+              <div class="cat-hover-btn">Shop Now <i class="fas fa-arrow-right"></i></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PRODUCTS (Home preview) -->
+      <section class="section featured-products">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Handpicked</span>
+            <h2 class="section-title">Featured Products</h2>
+            <p>Our most loved items — trending styles, top quality, unbeatable prices.</p>
+          </div>
+          <div class="filter-tabs" data-animate="fade-up">
+            <button class="filter-tab active" data-filter="all">All</button>
+            <button class="filter-tab" data-filter="women">Women</button>
+            <button class="filter-tab" data-filter="men">Men</button>
+            <button class="filter-tab" data-filter="accessories">Accessories</button>
+            <button class="filter-tab" data-filter="footwear">Footwear</button>
+          </div>
+          <div class="products-grid" id="products-grid" data-animate="fade-up"></div>
+          <div class="section-cta" data-animate="fade-up">
+            <button class="btn btn-outline-dark" data-page="shop">View All Products <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROMO BANNER -->
+      <section class="promo-banner">
+        <div class="container">
+          <div class="promo-grid">
+            <div class="promo-card promo-big" data-animate="fade-right">
+              <div class="promo-content">
+                <span class="promo-tag">Limited Time</span>
+                <h2>Summer Sale <br /><strong>Up to 60% Off</strong></h2>
+                <p>Don't miss out on our biggest sale of the year. Deals on top brands.</p>
+                <div class="countdown" id="countdown">
+                  <div class="time-block"><span id="cd-hours">00</span><label>Hours</label></div>
+                  <div class="time-sep">:</div>
+                  <div class="time-block"><span id="cd-mins">00</span><label>Mins</label></div>
+                  <div class="time-sep">:</div>
+                  <div class="time-block"><span id="cd-secs">00</span><label>Secs</label></div>
+                </div>
+                <button class="btn btn-white" data-page="shop">Shop the Sale <i class="fas fa-bolt"></i></button>
+              </div>
+            </div>
+            <div class="promo-side" data-animate="fade-left">
+              <div class="promo-card promo-small promo-small-1">
+                <div class="promo-img-bg" style="background-image:url('https://images.unsplash.com/photo-1618517048481-b2699e7c2f8e?w=600&q=80')"></div>
+                <div class="promo-content">
+                  <span class="promo-tag">New Season</span>
+                  <h3>Men's <br />Collection</h3>
+                  <button class="btn-link" data-page="men">Explore <i class="fas fa-arrow-right"></i></button>
+                </div>
+              </div>
+              <div class="promo-card promo-small promo-small-2">
+                <div class="promo-img-bg" style="background-image:url('https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80')"></div>
+                <div class="promo-content">
+                  <span class="promo-tag">Trending</span>
+                  <h3>Accessories <br />Edit</h3>
+                  <button class="btn-link" data-page="categories">Explore <i class="fas fa-arrow-right"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW ARRIVALS -->
+      <section class="section new-arrivals">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Just In</span>
+            <h2 class="section-title">New Arrivals</h2>
+            <p>Fresh styles dropped weekly. Be the first to wear the latest trends.</p>
+          </div>
+          <div class="arrivals-grid" id="arrivals-grid" data-animate="fade-up"></div>
+        </div>
+      </section>
+
+      <!-- BEST SELLERS -->
+      <section class="section best-sellers" style="background: var(--bg-soft);">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Top Rated</span>
+            <h2 class="section-title">Best Sellers</h2>
+            <p>Customer favourites — incredibly popular for good reason.</p>
+          </div>
+          <div class="best-sellers-layout" data-animate="fade-up">
+            <div class="best-sellers-feature"><div class="feature-product-card" id="feature-product"></div></div>
+            <div class="best-sellers-list" id="best-sellers-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section testimonials">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Reviews</span>
+            <h2 class="section-title">What Our Customers Say</h2>
+            <p>Real stories from real shoppers who love LuxeShop.</p>
+          </div>
+          <div class="testimonials-slider" data-animate="fade-up">
+            <div class="testimonials-track" id="testimonials-track"></div>
+            <div class="slider-controls">
+              <button class="slider-btn" id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+              <div class="slider-dots" id="slider-dots"></div>
+              <button class="slider-btn" id="next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <section class="newsletter">
+        <div class="newsletter-bg"><div class="nl-shape nl-shape-1"></div><div class="nl-shape nl-shape-2"></div></div>
+        <div class="container">
+          <div class="newsletter-inner" data-animate="fade-up">
+            <div class="nl-icon"><i class="fas fa-envelope-open-text"></i></div>
+            <h2>Join the LuxeShop Family</h2>
+            <p>Subscribe for exclusive deals, early access to new arrivals, style tips, and member-only discounts.</p>
+            <form class="nl-form" id="nl-form">
+              <input type="email" id="nl-email" placeholder="Enter your email address…" required />
+              <button type="submit" class="btn btn-white">Subscribe <i class="fas fa-paper-plane"></i></button>
+            </form>
+            <p class="nl-note"><i class="fas fa-lock"></i> We respect your privacy. Unsubscribe anytime.</p>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- END #page-home -->
+
+
+    <!-- ========================================
+         PAGE: SHOP
+    ======================================== -->
+    <div class="page" id="page-shop">
+      <div class="page-hero page-hero-shop">
+        <div class="container">
+          <div class="page-hero-content" data-animate="fade-up">
+            <span class="section-tag">All Products</span>
+            <h1>The Full Collection</h1>
+            <p>Every style, every occasion — browse our complete range of premium fashion and lifestyle products.</p>
+          </div>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="filter-tabs" style="margin-bottom:40px;">
+            <button class="filter-tab active" data-filter="all">All Items</button>
+            <button class="filter-tab" data-filter="women">Women</button>
+            <button class="filter-tab" data-filter="men">Men</button>
+            <button class="filter-tab" data-filter="accessories">Accessories</button>
+            <button class="filter-tab" data-filter="footwear">Footwear</button>
+          </div>
+          <div class="products-grid" id="shop-grid"></div>
+        </div>
+      </section>
+    </div><!-- END #page-shop -->
+
+
+    <!-- ========================================
+         PAGE: WOMEN
+    ======================================== -->
+    <div class="page" id="page-women">
+      <!-- Women Hero Banner -->
+      <section class="gender-hero gender-hero-women">
+        <div class="gender-hero-overlay"></div>
+        <div class="container">
+          <div class="gender-hero-content" data-animate="fade-up">
+            <span class="section-tag">Women's Collection</span>
+            <h1>Effortlessly <em>Chic</em></h1>
+            <p>From power dressing to weekend casual — discover pieces that move with you.</p>
+            <button class="btn btn-white" data-page="shop">Shop Women's <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Women lookbook row -->
+      <section class="section" style="background:#fff;">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Lookbook</span>
+            <h2 class="section-title">Style the Season</h2>
+            <p>Curated looks for every occasion — from brunch to boardroom.</p>
+          </div>
+          <div class="lookbook-grid" data-animate="fade-up">
+            <div class="lookbook-card">
+              <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500&q=80" alt="Summer Dress Look"/>
+              <div class="lookbook-info"><span>Summer Vibes</span><h4>Off-Shoulder Maxi Dress</h4></div>
+            </div>
+            <div class="lookbook-card lookbook-tall">
+              <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500&q=80" alt="Street Style"/>
+              <div class="lookbook-info"><span>Street Style</span><h4>Casual Chic Edit</h4></div>
+            </div>
+            <div class="lookbook-card">
+              <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&q=80" alt="Knitwear"/>
+              <div class="lookbook-info"><span>Essentials</span><h4>Cashmere & Knitwear</h4></div>
+            </div>
+            <div class="lookbook-card lookbook-wide">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&q=80" alt="Shopping"/>
+              <div class="lookbook-info"><span>New Season</span><h4>The Summer Edit</h4></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Women Products -->
+      <section class="section" style="background: var(--bg-soft);">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Women's</span>
+            <h2 class="section-title">Women's Fashion</h2>
+          </div>
+          <div class="products-grid" id="women-grid" data-animate="fade-up"></div>
+        </div>
+      </section>
+    </div><!-- END #page-women -->
+
+
+    <!-- ========================================
+         PAGE: MEN
+    ======================================== -->
+    <div class="page" id="page-men">
+      <section class="gender-hero gender-hero-men">
+        <div class="gender-hero-overlay"></div>
+        <div class="container">
+          <div class="gender-hero-content" data-animate="fade-up">
+            <span class="section-tag">Men's Collection</span>
+            <h1>Dressed for <em>Success</em></h1>
+            <p>Sharp tailoring, relaxed weekend wear and everything in between.</p>
+            <button class="btn btn-white" data-page="shop">Shop Men's <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Men lookbook -->
+      <section class="section" style="background:#fff;">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Lookbook</span>
+            <h2 class="section-title">The Men's Edit</h2>
+            <p>Modern essentials for the contemporary man.</p>
+          </div>
+          <div class="lookbook-grid" data-animate="fade-up">
+            <div class="lookbook-card">
+              <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=500&q=80" alt="Smart Casual"/>
+              <div class="lookbook-info"><span>Smart Casual</span><h4>The Blazer Edit</h4></div>
+            </div>
+            <div class="lookbook-card lookbook-tall">
+              <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500&q=80" alt="Tailoring"/>
+              <div class="lookbook-info"><span>Tailored</span><h4>Power Dressing</h4></div>
+            </div>
+            <div class="lookbook-card">
+              <img src="https://images.unsplash.com/photo-1506634572416-48cdfe530110?w=500&q=80" alt="Streetwear"/>
+              <div class="lookbook-info"><span>Street</span><h4>Urban Essentials</h4></div>
+            </div>
+            <div class="lookbook-card lookbook-wide">
+              <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=900&q=80" alt="Casual"/>
+              <div class="lookbook-info"><span>Weekend</span><h4>Off-Duty Comfort</h4></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Men Products -->
+      <section class="section" style="background: var(--bg-soft);">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <span class="section-tag">Men's</span>
+            <h2 class="section-title">Men's Fashion</h2>
+          </div>
+          <div class="products-grid" id="men-grid" data-animate="fade-up"></div>
+        </div>
+      </section>
+    </div><!-- END #page-men -->
+
+
+    <!-- ========================================
+         PAGE: CATEGORIES
+    ======================================== -->
+    <div class="page" id="page-categories">
+      <div class="page-hero page-hero-categories">
+        <div class="container">
+          <div class="page-hero-content" data-animate="fade-up">
+            <span class="section-tag">Browse</span>
+            <h1>All Categories</h1>
+            <p>Discover every collection we carry — from runway to everyday.</p>
+          </div>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="categories-grid-full" data-animate="fade-up">
+
+            <div class="cat-full-card" data-page="women">
+              <div class="cat-full-img">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700&q=80" alt="Women's Fashion"/>
+                <div class="cat-full-overlay">
+                  <span>284 Products</span>
+                  <h3>Women's Fashion</h3>
+                  <div class="cat-full-btn">Explore <i class="fas fa-arrow-right"></i></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cat-full-card" data-page="men">
+              <div class="cat-full-img">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=80" alt="Men's Fashion"/>
+                <div class="cat-full-overlay">
+                  <span>196 Products</span>
+                  <h3>Men's Fashion</h3>
+                  <div class="cat-full-btn">Explore <i class="fas fa-arrow-right"></i></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cat-full-card" data-page="shop">
+              <div class="cat-full-img">
+                <img src="https://images.unsplash.com/photo-1573408301185-9519f94a3e5a?w=700&q=80" alt="Accessories"/>
+                <div class="cat-full-overlay">
+                  <span>312 Products</span>
+                  <h3>Accessories</h3>
+                  <div class="cat-full-btn">Explore <i class="fas fa-arrow-right"></i></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cat-full-card" data-page="shop">
+              <div class="cat-full-img">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=80" alt="Footwear"/>
+                <div class="cat-full-overlay">
+                  <span>158 Products</span>
+                  <h3>Footwear</h3>
+                  <div class="cat-full-btn">Explore <i class="fas fa-arrow-right"></i></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cat-full-card" data-page="shop">
+              <div class="cat-full-img">
+                <img src="images/product_watch.png" alt="Watches"/>
+                <div class="cat-full-overlay">
+                  <span>92 Products</span>
+                  <h3>Watches &amp; Jewelry</h3>
+                  <div class="cat-full-btn">Explore <i class="fas fa-arrow-right"></i></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cat-full-card" data-page="shop">
+              <div class="cat-full-img">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700&q=80" alt="Bags"/>
+                <div class="cat-full-overlay">
+                  <span>124 Products</span>
+                  <h3>Bags &amp; Purses</h3>
+                  <div class="cat-full-btn">Explore <i class="fas fa-arrow-right"></i></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </div><!-- END #page-categories -->
+
+
+    <!-- ========================================
+         PAGE: CONTACT
+    ======================================== -->
+    <div class="page" id="page-contact">
+      <div class="page-hero page-hero-contact">
+        <div class="container">
+          <div class="page-hero-content" data-animate="fade-up">
+            <span class="section-tag">Get in Touch</span>
+            <h1>We'd Love to Hear <em>From You</em></h1>
+            <p>Questions, feedback, or just want to say hi? Our team is ready to help.</p>
+          </div>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="contact-layout" data-animate="fade-up">
+            <div class="contact-info">
+              <h3>Contact Information</h3>
+              <div class="contact-detail"><i class="fas fa-map-marker-alt"></i><div><strong>Address</strong><span>123 Fashion Ave, Suite 500<br/>New York, NY 10001</span></div></div>
+              <div class="contact-detail"><i class="fas fa-phone-alt"></i><div><strong>Phone</strong><span>+1 800 555 0199</span></div></div>
+              <div class="contact-detail"><i class="fas fa-envelope"></i><div><strong>Email</strong><span>hello@luxeshop.com</span></div></div>
+              <div class="contact-detail"><i class="fas fa-clock"></i><div><strong>Hours</strong><span>Mon–Fri: 9am–6pm EST<br/>Sat–Sun: 10am–4pm EST</span></div></div>
+              <div class="contact-social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <div class="contact-form-wrap">
+              <h3>Send a Message</h3>
+              <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                  <div class="form-group"><label>First Name</label><input type="text" placeholder="Emily"/></div>
+                  <div class="form-group"><label>Last Name</label><input type="text" placeholder="Johnson"/></div>
+                </div>
+                <div class="form-group"><label>Email</label><input type="email" placeholder="hello@example.com"/></div>
+                <div class="form-group"><label>Subject</label>
+                  <select><option>Order Inquiry</option><option>Returns & Exchanges</option><option>Product Question</option><option>Other</option></select>
+                </div>
+                <div class="form-group"><label>Message</label><textarea rows="5" placeholder="Tell us how we can help…"></textarea></div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message <i class="fas fa-paper-plane"></i></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div><!-- END #page-contact -->
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <a class="logo" data-page="home" style="cursor:pointer;">
+              <span class="logo-icon"><i class="fas fa-gem"></i></span>
+              <span class="logo-text">Luxe<span>Shop</span></span>
+            </a>
+            <p>Your destination for premium fashion and lifestyle products. Curated for those who appreciate quality, style, and value.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a data-page="home">Home</a></li>
+              <li><a data-page="shop">Shop All</a></li>
+              <li><a data-page="women">Women's</a></li>
+              <li><a data-page="men">Men's</a></li>
+              <li><a data-page="categories">Categories</a></li>
+              <li><a data-page="contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Customer Care</h4>
+            <ul>
+              <li><a href="#">Track My Order</a></li>
+              <li><a href="#">Returns &amp; Exchanges</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Contact Support</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+              <li><a data-page="women">Women's Fashion</a></li>
+              <li><a data-page="men">Men's Fashion</a></li>
+              <li><a data-page="categories">Accessories</a></li>
+              <li><a data-page="categories">Footwear</a></li>
+              <li><a data-page="categories">Watches &amp; Jewelry</a></li>
+              <li><a data-page="shop">Sale Items</a></li>
+            </ul>
+          </div>
+          <div class="footer-col footer-contact-col">
+            <h4>Get in Touch</h4>
+            <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>123 Fashion Ave, Suite 500<br/>New York, NY 10001</span></div>
+            <div class="contact-item"><i class="fas fa-phone-alt"></i><span>+1 800 555 0199</span></div>
+            <div class="contact-item"><i class="fas fa-envelope"></i><span>hello@luxeshop.com</span></div>
+            <div class="footer-payments">
+              <i class="fab fa-cc-visa"></i>
+              <i class="fab fa-cc-mastercard"></i>
+              <i class="fab fa-cc-paypal"></i>
+              <i class="fab fa-cc-apple-pay"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 LuxeShop. All rights reserved. Designed with <i class="fas fa-heart" style="color:#e74c6a;"></i> for fashion lovers.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== QUICK VIEW MODAL ===== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="quick-view-modal" id="quick-view-modal">
+      <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ===== MINI CART ===== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="mini-cart" id="mini-cart">
+    <div class="mini-cart-header">
+      <h3><i class="fas fa-shopping-bag"></i> Your Cart (<span id="cart-total-items">0</span>)</h3>
+      <button id="cart-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="mini-cart-items" id="mini-cart-items">
+      <div class="empty-cart"><i class="fas fa-shopping-bag"></i><p>Your cart is empty</p><button class="btn btn-primary btn-sm" data-page="shop">Start Shopping</button></div>
+    </div>
+    <div class="mini-cart-footer" id="mini-cart-footer" style="display:none;">
+      <div class="cart-subtotal"><span>Subtotal:</span><strong id="cart-subtotal">$0.00</strong></div>
+      <div class="cart-actions">
+        <a href="#" class="btn btn-outline-dark">View Cart</a>
+        <a href="#" class="btn btn-primary">Checkout <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- ===== NOTIFICATION TOAST ===== -->
+  <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toast-msg">Added to cart!</span></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
